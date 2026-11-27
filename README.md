@@ -1,13 +1,13 @@
-<h1 align="center">
-  # Yves Murhula Mapendo (jeys47)
-**Software Engineering Student | AI/ML, Systems & Backend Developer — Bukavu, DRC**
+<div align="center">
+  <h1>Yves Murhula Mapendo (jeys47)</h1>
+  <p><strong>Software Engineering Student | AI/ML, Systems &amp; Backend Developer — Bukavu, DRC</strong></p>
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=3776AB&center=true&vCenter=true&width=435&lines=Hi+👋,+I'm+Jeys+Murhula+Mapendo;Software+Engineering+Student;Backend+Developer;AI+%26+Systems+Learner;Linux+Enthusiast" alt="Typing SVG" />
 </h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Maintained%3F-yes-green.svg" alt="Maintained">
-  <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Follow&style=social" alt="Followers">
+  <img src="https://img.shields.io/github/followers/jeys47?label=Follow&style=social" alt="Followers">
 </p>
 
 <p align="center">
