@@ -1,4 +1,7 @@
 <h1 align="center">
+  # Yves Murhula Mapendo (jeys47)
+**Software Engineering Student | AI/ML, Systems & Backend Developer — Bukavu, DRC**
+
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=3776AB&center=true&vCenter=true&width=435&lines=Hi+👋,+I'm+Jeys+Murhula+Mapendo;Software+Engineering+Student;Backend+Developer;AI+%26+Systems+Learner;Linux+Enthusiast" alt="Typing SVG" />
 </h1>
 
